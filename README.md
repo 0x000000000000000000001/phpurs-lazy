@@ -1,6 +1,6 @@
 # phpurs-lazy
 
-> PHPurs checkout: see the [PHP library development guide](https://github.com/0x000000000000000000001/phpurs/blob/main/docs/libraries.md) for the TAST toolchain, FFI conventions and validation commands. This package has no standalone PHP test runner; validate changes through its consuming libraries.
+> PHPurs library: see the [PHP library development guide](https://github.com/0x000000000000000000001/phpurs/blob/main/docs/libraries.md) for FFI conventions and test commands. Run tests with `spago fetch && phpurs --spago-test --main Test.Main --output output --bundle && php output/Test.Main/main.mod.php`.
 
 [![Latest release](http://img.shields.io/github/release/purescript/purescript-lazy.svg)](https://github.com/purescript/purescript-lazy/releases)
 [![Build status](https://github.com/purescript/purescript-lazy/workflows/CI/badge.svg?branch=master)](https://github.com/purescript/purescript-lazy/actions?query=workflow%3ACI+branch%3Amaster)
